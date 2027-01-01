@@ -34,3 +34,11 @@ Expected release assets:
 - `fungi-app-macos-x86_64.tar.gz`
 
 This tap includes GitHub Actions that refresh both stable and nightly casks from the upstream GitHub releases and commit the result back to this repository.
+
+## License
+
+The original casks, scripts, workflows, and documentation in this tap are
+licensed under the [Apache License 2.0](LICENSE). The applications installed by
+the casks and any third-party material remain subject to their own licenses.
+This license does not grant rights to third-party or Fungi trademarks and
+branding.
