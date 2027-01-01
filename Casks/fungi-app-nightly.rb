@@ -1,9 +1,9 @@
 cask "fungi-app-nightly" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2026.12.26.110923"
-  sha256 arm:   "7ed2090529b7613607df588f5d9294030baff84cca792cb84306eb79ec95f6e9",
-         intel: "97bce06bcaf9eed4df7c4057c9778c4b1dbbd5522a8df639d47e53098832b5a3"
+  version "2027.01.01.134655"
+  sha256 arm:   "a2824505f3d23e44f8fde7fc6e6f557c44d354907d423820ce0fb4baed8f2339",
+         intel: "d3a80d6eece58c19258d3eab8387b6c9f97490134fe2e3cb23092c94a5fd75e8"
 
   url "https://github.com/enbop/fungi-app/releases/download/nightly/fungi-app-macos-#{arch}.tar.gz",
       verified: "github.com/enbop/fungi-app/"
